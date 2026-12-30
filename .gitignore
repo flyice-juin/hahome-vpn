@@ -1,0 +1,94 @@
+# Ignore Gradle project-specific cache directory
+.gradle
+
+# Ignore Gradle build output directory
+build
+
+# The destination for the Go Android archive.
+android/libs
+android_legacy/libs
+
+# Ignore ABI
+android/src/main/jniLibs/*
+
+# Android Studio files
+android_legacy/.idea
+android_legacy/local.properties
+android/.idea
+android/local.properties
+.idea
+
+# Output files from the Makefile:
+*.apk
+*.aab
+
+# Signing key
+tailscale.jks
+
+# android sdk dir
+/android-sdk/
+
+# Persistent $HOME/.android for `make docker-*` (keeps debug.keystore so
+# the debug signer is stable across container runs).
+.android-docker
+.android-integration-docker
+.cache-docker
+.gradle-docker
+
+# Java profiling output
+*.hprof
+
+#IDE
+.vscode
+.idea
+
+# Native libraries
+*.stripped
+*.unstripped
+
+# Debug symbols
+*.debug
+
+libtailscale.aar
+libtailscale-sources.jar
+.DS_Store
+
+tailscale.version
+
+# local tmp folder
+.tmp/
+
+# Hahome local release output
+/release/
+
+# Android/Kotlin generated files
+.kotlin/
+.cxx/
+.externalNativeBuild/
+*.iml
+local.properties
+
+# Signing keys and local app configuration
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+google-services.json
+GoogleService-Info.plist
+
+# Local environment files (keep the example file if one is added)
+.env
+.env.*
+!.env.example
+
+# Logs, crash dumps, and editor/OS temp files
+*.log
+hs_err_pid*
+.fleet/
+Thumbs.db
+Desktop.ini
+*.swp
+*~
